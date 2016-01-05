@@ -5,3 +5,4 @@ Please note: The jumpers at Enable-pins have been removed.
 
 # Connecting one steppermotor
 Please note: Enable jumpers are both in place
+![](https://cloud.githubusercontent.com/assets/5136950/11596022/f4879a28-9ab2-11e5-865b-b8b7f5746607.png)
