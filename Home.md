@@ -1,5 +1,6 @@
 # Connecting one or two DC-motors
 Please note: The jumpers at Enable-pins have been removed.
+![](https://cloud.githubusercontent.com/assets/5136950/13029149/0dbc7df2-d284-11e5-805b-e93a5ca1490a.png)
 
 
 # Connecting one steppermotor
